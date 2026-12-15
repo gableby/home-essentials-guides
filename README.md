@@ -6,16 +6,15 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 
 ## Guide map
 
-| Category | Guide topic | Store collection |
+| Guide | What it covers | Store collection |
 | --- | --- | --- |
-| Furniture | Living room, bedroom, and kitchen sizing and layout | [Furniture](https://gableby.com/collections/furniture) |
-| Bath & bedding | Bedding sets, layers, and basics for rest | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
-| Home décor | Accents and finishes that settle a room | [Home décor](https://gableby.com/collections/homedecor) |
-| Kitchen & dining | Cookware, serveware, and table essentials | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
-| Lighting | Ambient, task, and accent lighting | [Lighting](https://gableby.com/collections/lighting) |
-| Organization | Closet and home storage solutions | [Organization](https://gableby.com/collections/organization) |
-| Patio | Outdoor seating and décor | [Patio](https://gableby.com/collections/patio) |
-| Pet supplies | Dog and cat everyday essentials | [Pet supplies](https://gableby.com/collections/pet-supplies) |
+| [Furniture](https://guides.gableby.com/furniture/) | Living room, bedroom, and kitchen sizing and layout | [Furniture](https://gableby.com/collections/furniture) |
+| [Bedding](https://guides.gableby.com/bedding/) | Bedding sets, layers, and basics for rest | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
+| [Kitchen & dining](https://guides.gableby.com/kitchen/) | Cookware, serveware, and table essentials | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
+| [Lighting](https://guides.gableby.com/lighting/) | Ambient, task, and accent lighting | [Lighting](https://gableby.com/collections/lighting) |
+| [Organization](https://guides.gableby.com/organization/) | Closet and home storage solutions | [Organization](https://gableby.com/collections/organization) |
+| [Patio](https://guides.gableby.com/patio/) | Outdoor seating and décor | [Patio](https://gableby.com/collections/patio) |
+| [Pet supplies](https://guides.gableby.com/pet-supplies/) | Dog and cat everyday essentials | [Pet supplies](https://gableby.com/collections/pet-supplies) |
 
 ## What's inside each guide
 
@@ -26,13 +25,13 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 
 ## How this is organized
 
-- `furniture/` — seating, tables, and storage pieces
-- `bedding/` — bedding sets and sleep basics
-- `kitchen/` — cookware and dining essentials
-- `organization/` — closet and home storage
-- `lighting/` — indoor and task lighting
-- `patio/` — outdoor furniture and décor
-- `pet-supplies/` — dog and cat essentials
+- [Furniture](https://guides.gableby.com/furniture/) — seating, tables, and storage pieces
+- [Bedding](https://guides.gableby.com/bedding/) — bedding sets and sleep basics
+- [Kitchen & dining](https://guides.gableby.com/kitchen/) — cookware and dining essentials
+- [Organization](https://guides.gableby.com/organization/) — closet and home storage
+- [Lighting](https://guides.gableby.com/lighting/) — indoor and task lighting
+- [Patio](https://guides.gableby.com/patio/) — outdoor furniture and décor
+- [Pet supplies](https://guides.gableby.com/pet-supplies/) — dog and cat essentials
 
 ## Quick FAQ
 
