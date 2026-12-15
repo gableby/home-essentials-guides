@@ -49,6 +49,8 @@ Confirm the size fits the cat's resting spot, check the fabric for shedding and 
 
 ## Related collections
 
+- [← All home essentials guides](https://guides.gableby.com/)
+
 - Pet supplies — https://gableby.com/collections/pet-supplies
 - Dog supplies — https://gableby.com/collections/pet-dogs
 - Cat supplies — https://gableby.com/collections/pet-cats
