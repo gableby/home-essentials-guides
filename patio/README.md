@@ -1,6 +1,14 @@
 # Patio: Outdoor Seating & Décor
 
-A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard. See [gableby.com/collections/patio](https://gableby.com/collections/patio).
+**A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard, covering seating, tables, and outdoor accents for U.S. homes.** See [gableby.com/collections/patio](https://gableby.com/collections/patio).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Seating | Outdoor sofas, chairs, loveseats, benches | Weather exposure, seating count, stability, comfort | [Patio](https://gableby.com/collections/patio) |
+| Tables & surfaces | Side tables, coffee tables, dining tables | Footprint, wind stability, material, storage | [Patio](https://gableby.com/collections/patio) |
+| Outdoor décor | Cushions, rugs, pillows, lighting accents | Weather resistance, cleaning, cover fit, season use | [Patio](https://gableby.com/collections/patio) |
 
 ## What to measure before you buy
 
@@ -33,8 +41,17 @@ It depends on the climate and materials; covered storage or weather-resistant pi
 **What works best for a small balcony?**
 Stackable or foldable seating, slim side tables, and pieces that fit the balcony footprint usually make a small outdoor area feel more open.
 
+**How do I choose outdoor cushions and rugs?**
+Pick outdoor-grade, water-resistant fabrics that can be cleaned or covered, check thickness and comfort, and confirm the size and fit against the frame or patio space.
+
+**What materials suit a rainy or humid climate?**
+Weather-resistant wicker, metal or resin frames, rust-resistant hardware, and outdoor-safe fabrics handle moisture best; check drainage and care instructions for each piece.
+
 ## Related collections
 
 - Patio — https://gableby.com/collections/patio
 - Furniture — https://gableby.com/collections/furniture
 - Lighting — https://gableby.com/collections/lighting
+
+---
+*Last updated: 2026-12-15.*
