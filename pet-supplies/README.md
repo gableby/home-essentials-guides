@@ -62,3 +62,53 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/pet-supplies/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I pick the right pet bed size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the pet's length and allow room to stretch; check the bed dimensions against their favorite resting spot before buying."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are pet clothes suitable for all dogs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They depend on size, coat, and climate; measure the chest and neck, and watch for comfort and freedom of movement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What blankets are easy to keep clean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Machine-washable, dryer-safe fabrics that can be removed from a bed or washed on their own are the most practical for regular use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose a coat for a small or short-haired dog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the chest and neck, consider the weather and indoor time, and pick a lightweight or insulated coat that leaves the dog comfortable and able to move."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check before buying a cat bed or blanket?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the size fits the cat's resting spot, check the fabric for shedding and washability, and choose a material that suits the cat's age and preferred sleeping surface."
+      }
+    }
+  ]
+}
+</script>
