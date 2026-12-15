@@ -115,22 +115,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/kitchen/#article",
   "headline": "Kitchen & Dining: Cookware, Serveware & Table Essentials",
   "description": "A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used, covering pans, pots, dishes, utensils, and serveware for U.S. homes.",
   "url": "https://guides.gableby.com/kitchen/",
   "mainEntityOfPage": "https://guides.gableby.com/kitchen/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/kitchen.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Kitchen & Dining",
+  "keywords": "kitchen, dining, cookware, serveware, tableware, dishes, utensils, kitchen essentials",
+  "wordCount": 674,
+  "articleBody": "Kitchen & Dining: Cookware, Serveware & Table Essentials A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used, covering pans, pots, dishes, utensils, and serveware for U.S. homes. Browse gableby.com/collections/kitchen-dining. At a glance Category Typical items Key buying questions Store collection Cookware Skillets, saucepans, stock pots, frying pans Cooktop compatibility, material, heat range, durability Kitchen & dining Dining & tableware Plates, bowls, mugs, glasses, utensils Place settings, stackability, material, daily use Kitchen & dining Serveware & gadgets Platters, bowls, small tools and utensils Storage, materials used daily, how pieces nest Kitchen & dining What to know before you buy Cooktop and cookware fit — pan or pot base size against burners and induction or gas compatibility. Number of place settings — how many people eat at the table on a normal day versus on busy nights. Storage space — cabinet depth, drawer room, and whether pieces stack or nest. Materials used daily — what you reach for most often, so extras don't go unused. Key comparison dimensions Material — stainless steel, ",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -138,7 +147,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
