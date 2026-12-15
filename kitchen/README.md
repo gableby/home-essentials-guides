@@ -61,3 +61,53 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/kitchen/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What cookware does a first kitchen need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A basic skillet, a saucepan, a stock or soup pot, and a few utensils cover most everyday meals; add specialized pieces as routines grow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are nonstick pans safe for daily use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use them within the manufacturer's temperature and utensil guidance; check the material description and avoid metal tools that scratch the surface."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many dinnerware sets should I register for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Four to six place settings covers a small household; add extras for larger gatherings, and choose pieces that stack and store easily."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose cookware for an induction cooktop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that the base is induction-compatible and magnetic; confirm the pan size matches the burner and review the material, heat range, and handle comfort before buying."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What serveware is worth keeping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Versatile platters, serving bowls, and utensils that work for everyday meals and gatherings, stack or nest for storage, and hold up to regular washing are the most practical."
+      }
+    }
+  ]
+}
+</script>
