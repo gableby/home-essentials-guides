@@ -116,22 +116,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/furniture/#article",
   "headline": "Furniture: Living Room, Bedroom & Kitchen Pieces",
   "description": "A sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes.",
   "url": "https://guides.gableby.com/furniture/",
   "mainEntityOfPage": "https://guides.gableby.com/furniture/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/furniture.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Furniture",
+  "keywords": "furniture, living room furniture, bedroom furniture, kitchen furniture, sofas, beds, tables, storage pieces",
+  "wordCount": 702,
+  "articleBody": "Furniture: Living Room, Bedroom & Kitchen Pieces A sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes. Browse the collection at gableby.com/collections/furniture. At a glance Category Typical items Key buying questions Store collection Living room Sofas, armchairs, coffee and side tables, TV stands Size vs. walkway, seat depth, finish, storage Living room furniture Bedroom Beds, headboards, dressers, nightstands, wardrobes Bed frame size, storage, material, room clearance Bedroom furniture Kitchen & dining Dining tables, chairs, benches, storage cabinets Seating count, table size, assembly, durability Kitchen furniture What to measure before you buy Wall-to-wall footprint of the space, plus doorways and stairs the piece has to pass through. Seat height and depth against your existing sofa, bed, or dining chairs so pieces feel consistent. Clearance for walking paths, drawers, reclining mechanisms, and doors that swing open. Weight and assembly — how many boxes, and whether the setup can be done without tools. Key comparison dimensions Material and frame — solid wo",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -139,7 +148,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
