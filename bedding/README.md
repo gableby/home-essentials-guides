@@ -53,5 +53,9 @@ Match the sheet and cover dimensions to the exact mattress size; California king
 - Home décor — https://gableby.com/collections/homedecor
 - Pet supplies — https://gableby.com/collections/pet-supplies
 
+## About Gableby
+
+Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States. See the full catalog at [gableby.com](https://gableby.com/).
+
 ---
 *Last updated: 2026-12-15.*
