@@ -1,6 +1,14 @@
 # Kitchen & Dining: Cookware, Serveware & Table Essentials
 
-A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used. Browse [gableby.com/collections/kitchen-dining](https://gableby.com/collections/kitchen-dining).
+**A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used, covering pans, pots, dishes, utensils, and serveware for U.S. homes.** Browse [gableby.com/collections/kitchen-dining](https://gableby.com/collections/kitchen-dining).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Cookware | Skillets, saucepans, stock pots, frying pans | Cooktop compatibility, material, heat range, durability | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
+| Dining & tableware | Plates, bowls, mugs, glasses, utensils | Place settings, stackability, material, daily use | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
+| Serveware & gadgets | Platters, bowls, small tools and utensils | Storage, materials used daily, how pieces nest | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
 
 ## What to know before you buy
 
@@ -33,8 +41,17 @@ Use them within the manufacturer's temperature and utensil guidance; check the m
 **How many dinnerware sets should I register for?**
 Four to six place settings covers a small household; add extras for larger gatherings, and choose pieces that stack and store easily.
 
+**How do I choose cookware for an induction cooktop?**
+Check that the base is induction-compatible and magnetic; confirm the pan size matches the burner and review the material, heat range, and handle comfort before buying.
+
+**What serveware is worth keeping?**
+Versatile platters, serving bowls, and utensils that work for everyday meals and gatherings, stack or nest for storage, and hold up to regular washing are the most practical.
+
 ## Related collections
 
 - Kitchen & dining — https://gableby.com/collections/kitchen-dining
 - Organization — https://gableby.com/collections/organization
 - Patio — https://gableby.com/collections/patio
+
+---
+*Last updated: 2026-12-15.*
