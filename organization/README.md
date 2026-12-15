@@ -1,6 +1,14 @@
 # Organization: Closet & Home Storage Solutions
 
-A checklist for choosing storage bins, closet organizers, racks, and shelving that fits the space and the items being kept. See [gableby.com/collections/organization](https://gableby.com/collections/organization).
+**A checklist for choosing storage bins, closet organizers, racks, and shelving that fits the space and the items being kept, covering closet, drawer, pantry, and household storage for U.S. homes.** See [gableby.com/collections/organization](https://gableby.com/collections/organization).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Closet storage | Bins, hanging shelves, organizers, shoe racks | Interior dimensions, weight capacity, item sizes | [Organization](https://gableby.com/collections/organization) |
+| Drawer & shelf | Dividers, boxes, shelves, cubby units | Fit, visibility, stackability, airflow | [Organization](https://gableby.com/collections/organization) |
+| Home storage | Racks, cabinets, woven and fabric bins | Access, portability, room fit, material durability | [Closet organization](https://gableby.com/collections/closet-organization) |
 
 ## What to measure before you buy
 
@@ -33,8 +41,17 @@ They work well for lighter items and linens; check the material, handles, and an
 **What storage helps a small apartment feel tidy?**
 Vertical shelving, stackable bins, and pieces that fit existing closets usually free up more floor and counter space than large freestanding units.
 
+**How do I choose storage for shoes and accessories?**
+Measure the shelf or floor space, group similar items, and pick racks, bins, or dividers that match the item size and weight, with enough airflow for shoes.
+
+**Should storage bins be clear or solid?**
+Clear fronts make items easy to identify; solid fronts give a cleaner look. Choose based on how often the contents change and how the room is styled.
+
 ## Related collections
 
 - Organization — https://gableby.com/collections/organization
 - Closet organization — https://gableby.com/collections/closet-organization
 - Furniture — https://gableby.com/collections/furniture
+
+---
+*Last updated: 2026-12-15.*
