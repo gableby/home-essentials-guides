@@ -61,3 +61,53 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/patio/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What outdoor furniture lasts longest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look for weather-resistant frames, rust-resistant hardware, and outdoor-grade cushions; check the material description and care instructions before buying."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can patio furniture stay outside year-round?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the climate and materials; covered storage or weather-resistant pieces usually extend the life of the set in harsher seasons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What works best for a small balcony?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stackable or foldable seating, slim side tables, and pieces that fit the balcony footprint usually make a small outdoor area feel more open."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose outdoor cushions and rugs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick outdoor-grade, water-resistant fabrics that can be cleaned or covered, check thickness and comfort, and confirm the size and fit against the frame or patio space."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What materials suit a rainy or humid climate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weather-resistant wicker, metal or resin frames, rust-resistant hardware, and outdoor-safe fabrics handle moisture best; check drainage and care instructions for each piece."
+      }
+    }
+  ]
+}
+</script>
