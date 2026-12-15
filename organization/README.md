@@ -115,22 +115,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/organization/#article",
   "headline": "Organization: Closet & Home Storage Solutions",
   "description": "A checklist for choosing storage bins, closet organizers, racks, and shelving that fits the space and the items being kept, covering closet, drawer, pantry, and household storage for U.S. homes.",
   "url": "https://guides.gableby.com/organization/",
   "mainEntityOfPage": "https://guides.gableby.com/organization/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/organization.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Home Organization",
+  "keywords": "organization, storage bins, closet organizers, racks, shelving, pantry storage, household storage",
+  "wordCount": 644,
+  "articleBody": "Organization: Closet & Home Storage Solutions A checklist for choosing storage bins, closet organizers, racks, and shelving that fits the space and the items being kept, covering closet, drawer, pantry, and household storage for U.S. homes. See gableby.com/collections/organization. At a glance Category Typical items Key buying questions Store collection Closet storage Bins, hanging shelves, organizers, shoe racks Interior dimensions, weight capacity, item sizes Organization Drawer & shelf Dividers, boxes, shelves, cubby units Fit, visibility, stackability, airflow Organization Home storage Racks, cabinets, woven and fabric bins Access, portability, room fit, material durability Closet organization What to measure before you buy Interior dimensions of shelves, closets, cabinets, or drawers where storage pieces will sit. Item sizes — folded clothes, shoes, linens, pantry goods, or small parts, so bins and compartments match. Weight capacity for shelves, racks, and hanging organizers. Access and airflow — how often the storage is opened, and whether closed bins or open shelves suit the room. Key comparison dimensions Material — fabric, plastic, woven, metal, wood, or wire; how it hold",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -138,7 +147,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
