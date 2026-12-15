@@ -1,6 +1,14 @@
 # Furniture: Living Room, Bedroom & Kitchen Pieces
 
-A short checklist for sizing, laying out, and picking everyday furniture that fits the room and the routine. Browse the collection at [gableby.com/collections/furniture](https://gableby.com/collections/furniture).
+**A sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes.** Browse the collection at [gableby.com/collections/furniture](https://gableby.com/collections/furniture).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Living room | Sofas, armchairs, coffee and side tables, TV stands | Size vs. walkway, seat depth, finish, storage | [Living room furniture](https://gableby.com/collections/furniture-living-room-furniture) |
+| Bedroom | Beds, headboards, dressers, nightstands, wardrobes | Bed frame size, storage, material, room clearance | [Bedroom furniture](https://gableby.com/collections/furniture-bedroom-furniture) |
+| Kitchen & dining | Dining tables, chairs, benches, storage cabinets | Seating count, table size, assembly, durability | [Kitchen furniture](https://gableby.com/collections/furniture-kitchen-furniture) |
 
 ## What to measure before you buy
 
@@ -33,9 +41,18 @@ It depends on the frame, joinery, and weight rating. Look at the material, conne
 **What pieces make a small room feel larger?**
 Lower-profile seating, lighter finishes, and legs that keep the floor visible usually open up the space better than bulky, floor-hugging pieces.
 
+**How do I match new furniture to existing décor?**
+Start with the room's trim, flooring, and main fabric colors, then pick a finish that complements rather than repeats them; bring in texture through cushions, rugs, and throws.
+
+**What should I check before buying a bed or dresser?**
+Confirm the frame size fits the mattress, measure clearance for drawers and doors, check storage needs, and review the material and assembly details so the piece fits the bedroom layout.
+
 ## Related collections
 
 - Living room furniture — https://gableby.com/collections/furniture-living-room-furniture
 - Bedroom furniture — https://gableby.com/collections/furniture-bedroom-furniture
 - Kitchen furniture — https://gableby.com/collections/furniture-kitchen-furniture
 - Home décor — https://gableby.com/collections/homedecor
+
+---
+*Last updated: 2026-12-15.*
