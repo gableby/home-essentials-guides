@@ -1,6 +1,6 @@
 # Home Essentials Guides
 
-**A category-by-category buying and styling guide library for everyday U.S. homes — furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies — maintained by [Gableby](https://gableby.com).**
+**A category-by-category buying and styling guide library for everyday U.S. homes — furniture, bedding, kitchen, storage, lighting, patio, and pet supplies — maintained by [Gableby](https://gableby.com).**
 
 Each guide keeps short, decision-oriented checklists, comparison dimensions, common mistakes to avoid, and a quick FAQ. They complement the longer buying stories on [gableby.com](https://gableby.com).
 
