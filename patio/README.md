@@ -115,22 +115,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/patio/#article",
   "headline": "Patio: Outdoor Seating & Décor",
   "description": "A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard, covering seating, tables, and outdoor accents for U.S. homes.",
   "url": "https://guides.gableby.com/patio/",
   "mainEntityOfPage": "https://guides.gableby.com/patio/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/patio.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Patio & Outdoor",
+  "keywords": "patio, outdoor furniture, outdoor seating, cushions, rugs, patio décor, backyard",
+  "wordCount": 622,
+  "articleBody": "Patio: Outdoor Seating & Décor A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard, covering seating, tables, and outdoor accents for U.S. homes. See gableby.com/collections/patio. At a glance Category Typical items Key buying questions Store collection Seating Outdoor sofas, chairs, loveseats, benches Weather exposure, seating count, stability, comfort Patio Tables & surfaces Side tables, coffee tables, dining tables Footprint, wind stability, material, storage Patio Outdoor décor Cushions, rugs, pillows, lighting accents Weather resistance, cleaning, cover fit, season use Patio What to measure before you buy Outdoor footprint — deck, balcony, or yard space, plus any railings or obstacles. Weather exposure — direct sun, rain, humidity, and how the piece will be covered or stored off-season. Seating count — how many people the patio normally seats, and whether pieces need to be rearranged. Weight and stability — wind conditions, especially for lightweight chairs and side tables. Key comparison dimensions Material — weather-resistant wicker, metal, wood, resin, fabric cushions, or outdoor-safe plastics. Weather re",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -138,7 +147,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
