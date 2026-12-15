@@ -53,5 +53,9 @@ Clear fronts make items easy to identify; solid fronts give a cleaner look. Choo
 - Closet organization — https://gableby.com/collections/closet-organization
 - Furniture — https://gableby.com/collections/furniture
 
+## About Gableby
+
+Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States. See the full catalog at [gableby.com](https://gableby.com/).
+
 ---
 *Last updated: 2026-12-15.*
