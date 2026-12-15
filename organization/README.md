@@ -49,6 +49,8 @@ Clear fronts make items easy to identify; solid fronts give a cleaner look. Choo
 
 ## Related collections
 
+- [← All home essentials guides](https://guides.gableby.com/)
+
 - Organization — https://gableby.com/collections/organization
 - Closet organization — https://gableby.com/collections/closet-organization
 - Furniture — https://gableby.com/collections/furniture
