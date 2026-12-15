@@ -1,6 +1,14 @@
 # Lighting: Ambient, Task & Accent Light
 
-A checklist for choosing indoor lighting, string lights, ceiling fixtures, and task lamps that match the room's layout and what it's used for. Browse [gableby.com/collections/lighting](https://gableby.com/collections/lighting).
+**A checklist for choosing indoor lighting, string lights, ceiling fixtures, and task lamps that match the room's layout and what it's used for, covering ambient, task, and accent light for U.S. homes.** Browse [gableby.com/collections/lighting](https://gableby.com/collections/lighting).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Ambient lighting | Ceiling lights, flush mounts, floor lamps, pendants | Room function, mounting type, brightness, coverage | [Lighting](https://gableby.com/collections/lighting) |
+| Task lighting | Desk and table lamps, under-lighting, strip lights | Work surface, brightness, cord reach, dimmability | [Lighting](https://gableby.com/collections/lighting) |
+| Accent & décor | String lights, accent lamps, decorative fixtures | Mood, design, finish, installation type | [Lighting](https://gableby.com/collections/lighting) |
 
 ## What to know before you buy
 
@@ -33,8 +41,17 @@ LED brightness is measured in lumens; check the listed output and color temperat
 **What's the difference between flush mount and recessed lighting?**
 A flush mount sits against the ceiling surface; a recessed fixture sits inside the ceiling opening. Pick based on the existing housing and ceiling height.
 
+**How do I choose warm versus cool lighting?**
+Warm tones suit relaxed living and bedrooms; cooler tones suit task-focused spaces like kitchens and home offices. Check the listed color temperature before buying.
+
+**What should I confirm before installing a ceiling light?**
+Verify the mounting type matches the ceiling or socket, check whether bulbs are included, confirm brightness and dimmability, and review whether installation is plug-in, hardwired, or battery operated.
+
 ## Related collections
 
 - Lighting — https://gableby.com/collections/lighting
 - Furniture — https://gableby.com/collections/furniture
 - Home décor — https://gableby.com/collections/homedecor
+
+---
+*Last updated: 2026-12-15.*
