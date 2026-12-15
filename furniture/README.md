@@ -62,3 +62,53 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/furniture/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I choose the right sofa size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure the wall it will sit against and keep roughly 2–3 feet of open walking space around it; check the overall depth, not just the seat width."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ready-to-assemble furniture durable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the frame, joinery, and weight rating. Look at the material, connector hardware, and any load-bearing details before buying."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pieces make a small room feel larger?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lower-profile seating, lighter finishes, and legs that keep the floor visible usually open up the space better than bulky, floor-hugging pieces."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I match new furniture to existing décor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the room's trim, flooring, and main fabric colors, then pick a finish that complements rather than repeats them; bring in texture through cushions, rugs, and throws."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check before buying a bed or dresser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the frame size fits the mattress, measure clearance for drawers and doors, check storage needs, and review the material and assembly details so the piece fits the bedroom layout."
+      }
+    }
+  ]
+}
+</script>
