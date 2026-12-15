@@ -111,3 +111,34 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
   ]
 }
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://guides.gableby.com/bedding/#article",
+  "headline": "Bedding: Sets, Layers & Sleep Basics",
+  "description": "A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the mattress and the season, covering sheets, comforters, quilts, duvet covers, and pillow basics for U.S. homes.",
+  "url": "https://guides.gableby.com/bedding/",
+  "mainEntityOfPage": "https://guides.gableby.com/bedding/",
+  "image": [
+    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+    }
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
