@@ -49,6 +49,8 @@ Versatile platters, serving bowls, and utensils that work for everyday meals and
 
 ## Related collections
 
+- [← All home essentials guides](https://guides.gableby.com/)
+
 - Kitchen & dining — https://gableby.com/collections/kitchen-dining
 - Organization — https://gableby.com/collections/organization
 - Patio — https://gableby.com/collections/patio
