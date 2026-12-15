@@ -115,22 +115,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/lighting/#article",
   "headline": "Lighting: Ambient, Task & Accent Light",
   "description": "A checklist for choosing indoor lighting, string lights, ceiling fixtures, and task lamps that match the room's layout and what it's used for, covering ambient, task, and accent light for U.S. homes.",
   "url": "https://guides.gableby.com/lighting/",
   "mainEntityOfPage": "https://guides.gableby.com/lighting/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/lighting.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Lighting",
+  "keywords": "lighting, ambient light, task light, accent light, floor lamps, string lights, ceiling fixtures",
+  "wordCount": 692,
+  "articleBody": "Lighting: Ambient, Task & Accent Light A checklist for choosing indoor lighting, string lights, ceiling fixtures, and task lamps that match the room's layout and what it's used for, covering ambient, task, and accent light for U.S. homes. Browse gableby.com/collections/lighting. At a glance Category Typical items Key buying questions Store collection Ambient lighting Ceiling lights, flush mounts, floor lamps, pendants Room function, mounting type, brightness, coverage Lighting Task lighting Desk and table lamps, under-lighting, strip lights Work surface, brightness, cord reach, dimmability Lighting Accent & décor String lights, accent lamps, decorative fixtures Mood, design, finish, installation type Lighting What to know before you buy Room function — general ambient light, focused task light, or accent and mood lighting. Existing fixture or socket — ceiling mount, flush mount, recessed socket, wall outlet, or plug-in string lights. Bulb type and wattage — LED included or bulb sold separately; color temperature and brightness. Placement and reach — cord length, switch control, and where the light needs to fall. Key comparison dimensions Fixture type — ceiling light, flush mount, r",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -138,7 +147,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
