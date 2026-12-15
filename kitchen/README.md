@@ -111,3 +111,34 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
   ]
 }
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://guides.gableby.com/kitchen/#article",
+  "headline": "Kitchen & Dining: Cookware, Serveware & Table Essentials",
+  "description": "A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used, covering pans, pots, dishes, utensils, and serveware for U.S. homes.",
+  "url": "https://guides.gableby.com/kitchen/",
+  "mainEntityOfPage": "https://guides.gableby.com/kitchen/",
+  "image": [
+    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+    }
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
