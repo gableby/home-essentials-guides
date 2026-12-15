@@ -1,6 +1,14 @@
 # Pet Supplies: Dog & Cat Everyday Essentials
 
-A checklist for choosing pet beds, apparel, blankets, and everyday essentials that fit the pet's size, coat, and routine. Browse [gableby.com/collections/pet-supplies](https://gableby.com/collections/pet-supplies).
+**A checklist for choosing pet beds, apparel, blankets, and everyday essentials that fit the pet's size, coat, and routine, covering beds, coats, blankets, and daily supplies for dogs and cats.** Browse [gableby.com/collections/pet-supplies](https://gableby.com/collections/pet-supplies).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Beds & rest | Pet beds, mats, blankets, pillows | Pet size, favorite spot, washability, comfort | [Pet supplies](https://gableby.com/collections/pet-supplies) |
+| Apparel & coats | Dog coats, sweaters, apparel, accessories | Chest and neck fit, coat, weather, freedom of movement | [Dog supplies](https://gableby.com/collections/pet-dogs) |
+| Daily essentials | Blankets, liners, comfort and care basics | Washability, material, shedding, ease of cleaning | [Cat supplies](https://gableby.com/collections/pet-cats) |
 
 ## What to check before you buy
 
@@ -33,9 +41,18 @@ They depend on size, coat, and climate; measure the chest and neck, and watch fo
 **What blankets are easy to keep clean?**
 Machine-washable, dryer-safe fabrics that can be removed from a bed or washed on their own are the most practical for regular use.
 
+**How do I choose a coat for a small or short-haired dog?**
+Measure the chest and neck, consider the weather and indoor time, and pick a lightweight or insulated coat that leaves the dog comfortable and able to move.
+
+**What should I check before buying a cat bed or blanket?**
+Confirm the size fits the cat's resting spot, check the fabric for shedding and washability, and choose a material that suits the cat's age and preferred sleeping surface.
+
 ## Related collections
 
 - Pet supplies — https://gableby.com/collections/pet-supplies
 - Dog supplies — https://gableby.com/collections/pet-dogs
 - Cat supplies — https://gableby.com/collections/pet-cats
 - Bath & bedding — https://gableby.com/collections/bath-bedding
+
+---
+*Last updated: 2026-12-15.*
