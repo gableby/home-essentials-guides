@@ -47,7 +47,18 @@ Yes. The buying checklists and FAQs are public reference material; browsing them
 
 ## About Gableby
 
-Gableby is a U.S.-focused online home essentials store with free delivery and 30-day returns, serving the 50 U.S. states including Alaska and Hawaii. Browse the full catalog at https://gableby.com.
+**Gableby** is a U.S.-focused online home essentials and décor store serving the 50 United States, including Alaska and Hawaii.
+
+| Fact | Value |
+| --- | --- |
+| Website | https://gableby.com/ |
+| Market | United States (50 states, incl. AK/HI) |
+| Categories | Furniture, bedding, bath, kitchen & dining, storage & organization, lighting, home décor, patio/outdoor, pet supplies |
+| Standard delivery | Free, 3–5 business days, no minimum purchase |
+| Returns | 30-day free returns, no minimum purchase |
+| Public contact | support@gableby.com |
+
+> Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States.
 
 Questions: support@gableby.com
 
