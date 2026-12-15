@@ -61,3 +61,53 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/lighting/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many lights does a living room need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with one general ceiling or floor light, then add task or accent lighting where reading, dining, or display happens; layering usually works better than a single bright fixture."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are LED bulbs bright enough for a kitchen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LED brightness is measured in lumens; check the listed output and color temperature rather than relying on wattage alone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between flush mount and recessed lighting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A flush mount sits against the ceiling surface; a recessed fixture sits inside the ceiling opening. Pick based on the existing housing and ceiling height."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose warm versus cool lighting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Warm tones suit relaxed living and bedrooms; cooler tones suit task-focused spaces like kitchens and home offices. Check the listed color temperature before buying."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I confirm before installing a ceiling light?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verify the mounting type matches the ceiling or socket, check whether bulbs are included, confirm brightness and dimmability, and review whether installation is plug-in, hardwired, or battery operated."
+      }
+    }
+  ]
+}
+</script>
