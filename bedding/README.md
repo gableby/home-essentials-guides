@@ -115,22 +115,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/bedding/#article",
   "headline": "Bedding: Sets, Layers & Sleep Basics",
   "description": "A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the mattress and the season, covering sheets, comforters, quilts, duvet covers, and pillow basics for U.S. homes.",
   "url": "https://guides.gableby.com/bedding/",
   "mainEntityOfPage": "https://guides.gableby.com/bedding/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/bedding.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Bedding",
+  "keywords": "bedding, sheets, comforters, quilts, duvet covers, pillows, blankets, sleep basics",
+  "wordCount": 708,
+  "articleBody": "Bedding: Sets, Layers & Sleep Basics A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the mattress and the season, covering sheets, comforters, quilts, duvet covers, and pillow basics for U.S. homes. See the collection at gableby.com/collections/bath-bedding. At a glance Category Typical items Key buying questions Store collection Sheets & pillowcases Sheet sets, pillowcases, fitted and flat sheets Mattress size, pocket depth, fabric weave, care Bath & bedding Covers & layers Comforters, quilts, duvet covers, blankets, coverlets Weight and warmth, set contents, season, washability Bath & bedding Sleep basics Pillows, pillow protectors, bedding accessories Loft and support, fabric, ease of cleaning Bath & bedding What to measure before you buy Mattress size — twin, full, queen, king, or California king; sheet sizing must match the mattress. Mattress depth — pocket depth for fitted sheets, especially on thick mattresses or toppers. Bed frame height — how much drape you want from a coverlet or quilt. Season and climate — warm layers for cool nights versus lightweight covers for warmer rooms. Key comparison dimensions Fabric and weave — cotton, cot",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -138,7 +147,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
