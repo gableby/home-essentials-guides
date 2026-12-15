@@ -49,6 +49,8 @@ Confirm the frame size fits the mattress, measure clearance for drawers and door
 
 ## Related collections
 
+- [← All home essentials guides](https://guides.gableby.com/)
+
 - Living room furniture — https://gableby.com/collections/furniture-living-room-furniture
 - Bedroom furniture — https://gableby.com/collections/furniture-bedroom-furniture
 - Kitchen furniture — https://gableby.com/collections/furniture-kitchen-furniture
