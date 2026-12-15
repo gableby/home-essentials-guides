@@ -49,6 +49,8 @@ Verify the mounting type matches the ceiling or socket, check whether bulbs are 
 
 ## Related collections
 
+- [← All home essentials guides](https://guides.gableby.com/)
+
 - Lighting — https://gableby.com/collections/lighting
 - Furniture — https://gableby.com/collections/furniture
 - Home décor — https://gableby.com/collections/homedecor
