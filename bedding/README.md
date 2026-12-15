@@ -1,6 +1,14 @@
 # Bedding: Sets, Layers & Sleep Basics
 
-A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the bed and the season. See the collection at [gableby.com/collections/bath-bedding](https://gableby.com/collections/bath-bedding).
+**A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the mattress and the season, covering sheets, comforters, quilts, duvet covers, and pillow basics for U.S. homes.** See the collection at [gableby.com/collections/bath-bedding](https://gableby.com/collections/bath-bedding).
+
+## At a glance
+
+| Category | Typical items | Key buying questions | Store collection |
+| --- | --- | --- | --- |
+| Sheets & pillowcases | Sheet sets, pillowcases, fitted and flat sheets | Mattress size, pocket depth, fabric weave, care | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
+| Covers & layers | Comforters, quilts, duvet covers, blankets, coverlets | Weight and warmth, set contents, season, washability | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
+| Sleep basics | Pillows, pillow protectors, bedding accessories | Loft and support, fabric, ease of cleaning | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
 
 ## What to measure before you buy
 
@@ -33,8 +41,17 @@ A comforter is a filled cover ready to use; a quilt is a thinner, often stitched
 **How do I choose sheets for a warm sleeper?**
 Look for lightweight, breathable weaves and looser weaves that move air; check the fabric description and wash instructions before buying.
 
+**How do I pick bedding for cold weather?**
+Choose medium to heavy layers such as flannel sheets, quilts, or comforters, and check warmth versus breathability so the bed stays warm without overheating.
+
+**What size bedding fits a king or California king bed?**
+Match the sheet and cover dimensions to the exact mattress size; California king sheets differ from standard king, so confirm the mattress measurements before ordering.
+
 ## Related collections
 
 - Bath & bedding — https://gableby.com/collections/bath-bedding
 - Home décor — https://gableby.com/collections/homedecor
 - Pet supplies — https://gableby.com/collections/pet-supplies
+
+---
+*Last updated: 2026-12-15.*
