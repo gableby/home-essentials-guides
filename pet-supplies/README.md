@@ -116,22 +116,31 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/pet-supplies/#article",
   "headline": "Pet Supplies: Dog & Cat Everyday Essentials",
   "description": "A checklist for choosing pet beds, apparel, blankets, and everyday essentials that fit the pet's size, coat, and routine, covering beds, coats, blankets, and daily supplies for dogs and cats.",
   "url": "https://guides.gableby.com/pet-supplies/",
   "mainEntityOfPage": "https://guides.gableby.com/pet-supplies/",
-  "image": [
-    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
-  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://guides.gableby.com/assets/pet-supplies.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "Pet Supplies",
+  "keywords": "pet supplies, dog beds, cat beds, pet apparel, blankets, dog essentials, cat essentials",
+  "wordCount": 689,
+  "articleBody": "Pet Supplies: Dog & Cat Everyday Essentials A checklist for choosing pet beds, apparel, blankets, and everyday essentials that fit the pet's size, coat, and routine, covering beds, coats, blankets, and daily supplies for dogs and cats. Browse gableby.com/collections/pet-supplies. At a glance Category Typical items Key buying questions Store collection Beds & rest Pet beds, mats, blankets, pillows Pet size, favorite spot, washability, comfort Pet supplies Apparel & coats Dog coats, sweaters, apparel, accessories Chest and neck fit, coat, weather, freedom of movement Dog supplies Daily essentials Blankets, liners, comfort and care basics Washability, material, shedding, ease of cleaning Cat supplies What to check before you buy Pet size and weight — breed, weight, and body length for beds, coats, and apparel. Coat and weather — short or long coat, indoor versus outdoor time, and the season. Sleep space — bed size, favorite resting spot, and whether the pet chews or paws at fabrics. Washability — whether covers or blankets can be removed and machine washed. Key comparison dimensions Material — soft fabric, flannel, polyester, fleece, knit, or durable woven blends; how it holds up to s",
   "author": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/"
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://gableby.com/#organization",
     "name": "Gableby",
     "url": "https://gableby.com/",
     "logo": {
@@ -139,7 +148,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
       "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
     }
   },
-  "datePublished": "2026-12-15",
-  "dateModified": "2026-12-15"
+  "datePublished": "2026-12-15T08:00:00-08:00",
+  "dateModified": "2026-12-15T08:00:00-08:00"
 }
 </script>
