@@ -63,3 +63,66 @@ Questions: support@gableby.com
 
 ---
 *Last updated: 2026-12-15.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://gableby.com/#organization",
+  "name": "Gableby",
+  "url": "https://gableby.com/",
+  "description": "Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States.",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "support@gableby.com",
+    "areaServed": "US",
+    "availableLanguage": "English"
+  },
+  "sameAs": [
+    "https://github.com/gableby",
+    "https://www.youtube.com/@gableby",
+    "https://www.pinterest.com/gableby/",
+    "https://www.tumblr.com/gableby",
+    "https://medium.com/@gableby"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://guides.gableby.com/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who publishes these guides?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The guides are published and maintained by Gableby, a U.S.-focused online home essentials store at https://gableby.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do the guides relate to the store catalog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each guide links to the matching store collection. The guides cover how to choose and compare; the catalog carries the available products in that category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the guides free to read?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The buying checklists and FAQs are public reference material; browsing them does not require an account or purchase."
+      }
+    }
+  ]
+}
+</script>
