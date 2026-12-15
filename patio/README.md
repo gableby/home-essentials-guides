@@ -111,3 +111,34 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
   ]
 }
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://guides.gableby.com/patio/#article",
+  "headline": "Patio: Outdoor Seating & Décor",
+  "description": "A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard, covering seating, tables, and outdoor accents for U.S. homes.",
+  "url": "https://guides.gableby.com/patio/",
+  "mainEntityOfPage": "https://guides.gableby.com/patio/",
+  "image": [
+    "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gableby",
+    "url": "https://gableby.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://gableby.com/cdn/shop/t/1/assets/gableby-logo.png?v=61965460052099123841795981206"
+    }
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
