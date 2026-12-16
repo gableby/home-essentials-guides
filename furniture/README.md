@@ -113,8 +113,7 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
 }
 </script>
 
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "@id": "https://guides.gableby.com/furniture/#article",
@@ -130,8 +129,8 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
   },
   "articleSection": "Furniture",
   "keywords": "furniture, living room furniture, bedroom furniture, kitchen furniture, sofas, beds, tables, storage pieces",
-  "wordCount": 702,
-  "articleBody": "Furniture: Living Room, Bedroom & Kitchen Pieces A sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes. Browse the collection at gableby.com/collections/furniture. At a glance Category Typical items Key buying questions Store collection Living room Sofas, armchairs, coffee and side tables, TV stands Size vs. walkway, seat depth, finish, storage Living room furniture Bedroom Beds, headboards, dressers, nightstands, wardrobes Bed frame size, storage, material, room clearance Bedroom furniture Kitchen & dining Dining tables, chairs, benches, storage cabinets Seating count, table size, assembly, durability Kitchen furniture What to measure before you buy Wall-to-wall footprint of the space, plus doorways and stairs the piece has to pass through. Seat height and depth against your existing sofa, bed, or dining chairs so pieces feel consistent. Clearance for walking paths, drawers, reclining mechanisms, and doors that swing open. Weight and assembly — how many boxes, and whether the setup can be done without tools. Key comparison dimensions Material and frame — solid wo",
+  "wordCount": 444,
+  "articleBody": "Furniture: Living Room, Bedroom & Kitchen Pieces\nA sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes. Browse the collection at gableby.com/collections/furniture.\nAt a glance\nCategory Typical items Key buying questions Store collection\nLiving room Sofas, armchairs, coffee and side tables, TV stands Size vs. walkway, seat depth, finish, storage Living room furniture\nBedroom Beds, headboards, dressers, nightstands, wardrobes Bed frame size, storage, material, room clearance Bedroom furniture\nKitchen & dining Dining tables, chairs, benches, storage cabinets Seating count, table size, assembly, durability Kitchen furniture\nWhat to measure before you buy\nWall-to-wall footprint of the space, plus doorways and stairs the piece has to pass through.\nSeat height and depth against your existing sofa, bed, or dining chairs so pieces feel consistent.\nClearance for walking paths, drawers, reclining mechanisms, and doors that swing open.\nWeight and assembly — how many boxes, and whether the setup can be done without tools.\nKey comparison dimensions\nMaterial and frame — solid wood, engineered wood, metal, or a combination; how the frame is joined.\nSeating comfort — cushion fill, firmness, and whether the cover is removable or fixed.\nFinish and color — how the tone reads in natural light versus under room lighting.\nStorage and function — built-in shelves, drawers, lift-top tables, or extendable leaves.\nCommon mistakes to avoid\nOrdering a piece that looks right in the photo but is too deep for the walkway.\nForgetting to check that arms, legs, or overhangs clear side tables and rugs.\nPicking a finish that clashes with the existing trim, flooring, or fabrics in the room.\nQuick FAQ\nHow do I choose the right sofa size?\nMeasure the wall it will sit against and keep roughly 2–3 feet of open walking space around it; check the overall depth, not just the seat width.\nIs ready-to-assemble furniture durable?\nIt depends on the frame, joinery, and weight rating. Look at the material, connector hardware, and any load-bearing details before buying.\nWhat pieces make a small room feel larger?\nLower-profile seating, lighter finishes, and legs that keep the floor visible usually open up the space better than bulky, floor-hugging pieces.\nHow do I match new furniture to existing décor?\nStart with the room's trim, flooring, and main fabric colors, then pick a finish that complements rather than repeats them; bring in texture through cushions, rugs, and throws.\nWhat should I check before buying a bed or dresser?\nConfirm the frame size fits the mattress, measure clearance for drawers and doors, check storage needs, and review the material and assembly details so the piece fits the bedroom layout.",
   "author": {
     "@type": "Organization",
     "@id": "https://gableby.com/#organization",
@@ -149,6 +148,5 @@ Gableby is a U.S.-focused online home essentials and décor store offering furni
     }
   },
   "datePublished": "2026-12-15T08:00:00-08:00",
-  "dateModified": "2026-12-15T08:00:00-08:00"
-}
-</script>
+  "dateModified": "2026-12-16T08:00:00-08:00"
+}</script>
