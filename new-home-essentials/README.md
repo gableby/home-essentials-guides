@@ -62,6 +62,16 @@ Sort what you own first, then choose bins, racks, and shelves sized to what actu
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+- [Bedding: Sets, Layers & Sleep Basics](https://guides.gableby.com/bedding/)
+- [Kitchen & Dining: Cookware, Serveware & Table Essentials](https://guides.gableby.com/kitchen/)
+- [Lighting: Ambient, Task & Accent Light](https://guides.gableby.com/lighting/)
+- [Organization: Closet & Home Storage Solutions](https://guides.gableby.com/organization/)
+- [Patio: Outdoor Seating & Décor](https://guides.gableby.com/patio/)
+- [Pet Supplies: Dog & Cat Everyday Essentials](https://guides.gableby.com/pet-supplies/)
+
 - Furniture — https://gableby.com/collections/furniture
 - Bath & bedding — https://gableby.com/collections/bath-bedding
 - Kitchen & dining — https://gableby.com/collections/kitchen-dining
