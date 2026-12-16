@@ -106,9 +106,15 @@ Questions: support@gableby.com
   "@id": "https://guides.gableby.com/#guides",
   "name": "Gableby home essentials guides",
   "itemListElement": [
-    {% assign home_docs = site.pages | where_exp: "x", "x.layout != 'category' and x.url != '/'" | sort: "title" %}
+    {% assign home_docs = site.pages | sort: "title" %}
+    {% assign guide_total = 0 %}
+    {% for p in home_docs %}{% if p.layout != 'category' and p.url != '/' %}{% assign guide_total = guide_total | plus: 1 %}{% endif %}{% endfor %}
+    {% assign guide_idx = 0 %}
     {% for p in home_docs %}
-    { "@type": "ListItem", "position": {{ forloop.index }}, "url": "https://guides.gableby.com{{ p.url }}", "name": {{ p.title | jsonify }} }{% unless forloop.last %},{% endunless %}
+      {% if p.layout != 'category' and p.url != '/' %}
+        {% assign guide_idx = guide_idx | plus: 1 %}
+        { "@type": "ListItem", "position": {{ guide_idx }}, "url": "https://guides.gableby.com{{ p.url }}", "name": {{ p.title | jsonify }} }{% if guide_idx < guide_total %},{% endif %}
+      {% endif %}
     {% endfor %}
   ]
 }
