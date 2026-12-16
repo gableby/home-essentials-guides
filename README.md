@@ -16,6 +16,8 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 | [Organization](https://guides.gableby.com/organization/) | Closet and home storage solutions | [Organization](https://gableby.com/collections/organization) |
 | [Patio](https://guides.gableby.com/patio/) | Outdoor seating and décor | [Patio](https://gableby.com/collections/patio) |
 | [Pet supplies](https://guides.gableby.com/pet-supplies/) | Dog and cat everyday essentials | [Pet supplies](https://gableby.com/collections/pet-supplies) |
+| [Small-space living](https://guides.gableby.com/small-space-living/) | Furniture, storage, and layout choices for compact rooms | [Furniture](https://gableby.com/collections/furniture) · [Organization](https://gableby.com/collections/organization) |
+| [Home décor & styling](https://guides.gableby.com/home-decor-styling/) | Colors, textiles, rugs, mirrors, and layered décor | [Home décor](https://gableby.com/collections/homedecor) |
 
 ## What's inside each guide
 
@@ -34,6 +36,8 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 - [Lighting](https://guides.gableby.com/lighting/) — indoor and task lighting
 - [Patio](https://guides.gableby.com/patio/) — outdoor furniture and décor
 - [Pet supplies](https://guides.gableby.com/pet-supplies/) — dog and cat essentials
+- [Small-space living](https://guides.gableby.com/small-space-living/) — compact-room furniture, storage, and layout
+- [Home décor & styling](https://guides.gableby.com/home-decor-styling/) — colors, textiles, rugs, and layers
 
 ## Quick FAQ
 
