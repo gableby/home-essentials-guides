@@ -3,6 +3,11 @@ layout: default
 title: "Pet Supplies: Dog & Cat Everyday Essentials"
 description: "A checklist for choosing pet beds, apparel, blankets, and everyday essentials that fit the pet's size, coat, and routine, covering beds, coats, blankets, and daily supplies for dogs and cats."
 image: "https://guides.gableby.com/assets/pet-supplies.jpg"
+category: pet-supplies
+category_name: Pet Supplies
+collection: /collections/pet-supplies
+collection_name: Pet Supplies
+tags: [dogs, cats, pet-beds, everyday-essentials]
 ---
 
 # Pet Supplies: Dog & Cat Everyday Essentials
