@@ -171,9 +171,9 @@
           {% assign guides = site.pages | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
           <ul class="guides-cols">
             {% for g in guides %}
-              {% unless g.url == '/' %}
+              {% if g.category and g.url != '/' %}
               <li><a href="{{ g.url }}">{{ g.title }}</a></li>
-              {% endunless %}
+              {% endif %}
             {% endfor %}
           </ul>
         </div>
