@@ -3,6 +3,11 @@ layout: default
 title: "Organization: Closet & Home Storage Solutions"
 description: "A checklist for choosing storage bins, closet organizers, racks, and shelving that fits the space and the items being kept, covering closet, drawer, pantry, and household storage for U.S. homes."
 image: "https://guides.gableby.com/assets/organization.jpg"
+category: organization
+category_name: Organization
+collection: /collections/organization
+collection_name: Organization
+tags: [storage, closet, pantry, shelving, bins]
 ---
 
 # Organization: Closet & Home Storage Solutions
