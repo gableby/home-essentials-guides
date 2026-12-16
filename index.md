@@ -10,20 +10,22 @@ description: "Category-by-category buying and styling guide library for everyday
 
 Each guide keeps short, decision-oriented checklists, comparison dimensions, common mistakes to avoid, and a quick FAQ. They complement the longer buying stories on [gableby.com](https://gableby.com).
 
-## Guide map
+## Browse by category
 
-| Guide | What it covers | Store collection |
-| --- | --- | --- |
-| [New home essentials](https://guides.gableby.com/new-home-essentials/) | Prioritized room-by-room checklist for setting up a new home | [Gableby store](https://gableby.com/) |
-| [Furniture](https://guides.gableby.com/furniture/) | Living room, bedroom, and kitchen sizing and layout | [Furniture](https://gableby.com/collections/furniture) |
-| [Bedding](https://guides.gableby.com/bedding/) | Bedding sets, layers, and basics for rest | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
-| [Kitchen & dining](https://guides.gableby.com/kitchen/) | Cookware, serveware, and table essentials | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
-| [Lighting](https://guides.gableby.com/lighting/) | Ambient, task, and accent lighting | [Lighting](https://gableby.com/collections/lighting) |
-| [Organization](https://guides.gableby.com/organization/) | Closet and home storage solutions | [Organization](https://gableby.com/collections/organization) |
-| [Patio](https://guides.gableby.com/patio/) | Outdoor seating and décor | [Patio](https://gableby.com/collections/patio) |
-| [Pet supplies](https://guides.gableby.com/pet-supplies/) | Dog and cat everyday essentials | [Pet supplies](https://gableby.com/collections/pet-supplies) |
-| [Small-space living](https://guides.gableby.com/small-space-living/) | Furniture, storage, and layout choices for compact rooms | [Furniture](https://gableby.com/collections/furniture) · [Organization](https://gableby.com/collections/organization) |
-| [Home décor & styling](https://guides.gableby.com/home-decor-styling/) | Colors, textiles, rugs, mirrors, and layered décor | [Home décor](https://gableby.com/collections/homedecor) |
+{% assign home_cats = "furniture,bedding,kitchen,lighting,organization,patio,pet-supplies,home-decor,essentials" | split: "," %}
+<div class="cat-grid">
+{% for c in home_cats %}
+  {% assign cat_page = site.pages | where: "category", c | where_exp: "x", "x.layout == 'category'" | first %}
+  {% assign docs = site.pages | where: "category", c | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
+  {% if docs.size > 0 %}
+  <div class="cat-card">
+    <h3><a href="/categories/{{ c }}/">{{ cat_page.category_name }}</a></h3>
+    <p>{{ cat_page.description }}</p>
+    <div class="cat-meta">{{ docs.size }} guide{{ docs.size | pluralize }}</div>
+  </div>
+  {% endif %}
+{% endfor %}
+</div>
 
 ## What's inside each guide
 
@@ -31,19 +33,6 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 - **Key comparison dimensions** — materials, comfort, finish, function, and durability
 - **Common mistakes to avoid** — sizing, compatibility, storage, and weather pitfalls
 - **Quick FAQ** — short answers to common buying questions
-
-## How this is organized
-
-- [New home essentials](https://guides.gableby.com/new-home-essentials/) — prioritized room-by-room checklist
-- [Furniture](https://guides.gableby.com/furniture/) — seating, tables, and storage pieces
-- [Bedding](https://guides.gableby.com/bedding/) — bedding sets and sleep basics
-- [Kitchen & dining](https://guides.gableby.com/kitchen/) — cookware and dining essentials
-- [Organization](https://guides.gableby.com/organization/) — closet and home storage
-- [Lighting](https://guides.gableby.com/lighting/) — indoor and task lighting
-- [Patio](https://guides.gableby.com/patio/) — outdoor furniture and décor
-- [Pet supplies](https://guides.gableby.com/pet-supplies/) — dog and cat essentials
-- [Small-space living](https://guides.gableby.com/small-space-living/) — compact-room furniture, storage, and layout
-- [Home décor & styling](https://guides.gableby.com/home-decor-styling/) — colors, textiles, rugs, and layers
 
 ## Quick FAQ
 
@@ -74,8 +63,7 @@ Yes. The buying checklists and FAQs are public reference material; browsing them
 Questions: support@gableby.com
 
 ---
-*Last updated: 2026-12-16.*
-
+*Last updated: 2026-12-17.*
 
 <script type="application/ld+json">
 {
@@ -107,6 +95,21 @@ Questions: support@gableby.com
         "text": "Yes. The buying checklists and FAQs are public reference material; browsing them does not require an account or purchase."
       }
     }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://guides.gableby.com/#guides",
+  "name": "Gableby home essentials guides",
+  "itemListElement": [
+    {% assign home_docs = site.pages | where_exp: "x", "x.layout != 'category' and x.url != '/'" | sort: "title" %}
+    {% for p in home_docs %}
+    { "@type": "ListItem", "position": {{ forloop.index }}, "url": "https://guides.gableby.com{{ p.url }}", "name": {{ p.title | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
   ]
 }
 </script>
