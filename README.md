@@ -88,7 +88,10 @@ Questions: support@gableby.com
     "https://www.youtube.com/@gableby",
     "https://www.pinterest.com/gableby/",
     "https://www.tumblr.com/gableby",
-    "https://medium.com/@gableby"
+    "https://medium.com/@gableby",
+    "https://bsky.app/profile/gableby.bsky.social",
+    "https://mastodon.social/@gableby",
+    "https://www.twitch.tv/gableby"
   ]
 }
 </script>
