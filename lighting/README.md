@@ -56,6 +56,7 @@ Verify the mounting type matches the ceiling or socket, check whether bulbs are 
 - [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
 - [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
 - [Patio: Outdoor Seating & Décor](https://guides.gableby.com/patio/)
+- [Home Décor & Styling: Colors, Textiles, Rugs & Layers](https://guides.gableby.com/home-decor-styling/)
 
 - Lighting — https://gableby.com/collections/lighting
 - Furniture — https://gableby.com/collections/furniture
