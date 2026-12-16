@@ -57,6 +57,8 @@ Confirm the frame size fits the mattress, measure clearance for drawers and door
 - [Bedding: Sets, Layers & Sleep Basics](https://guides.gableby.com/bedding/)
 - [Lighting: Ambient, Task & Accent Light](https://guides.gableby.com/lighting/)
 - [Patio: Outdoor Seating & Décor](https://guides.gableby.com/patio/)
+- [Small-Space Living: Furniture, Storage & Layout for Compact Homes](https://guides.gableby.com/small-space-living/)
+- [Home Décor & Styling: Colors, Textiles, Rugs & Layers](https://guides.gableby.com/home-decor-styling/)
 
 - Living room furniture — https://gableby.com/collections/furniture-living-room-furniture
 - Bedroom furniture — https://gableby.com/collections/furniture-bedroom-furniture
