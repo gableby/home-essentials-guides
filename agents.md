@@ -338,7 +338,7 @@ This repository hosts the public buying guides for the store at https://gableby.
 ## Related resources
 
 - [Main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies.
-- [Open Data](https://guides.gableby.com/open-data/): Public brand facts, the guide directory map, and machine-readable entries for search and AI references.
+- [Open Data](https://guides.gableby.com/open-data/): Public brand facts, catalog structure, and machine-readable entries for search and AI references.
 - [SEO/GEO structured-data toolkit](https://github.com/gableby/shopify-seo-geo-toolkit): Schema templates, checklists, and field notes for Shopify home-goods stores.
 - [Guide map and FAQ](https://guides.gableby.com/): Overview of the buying guides and common questions.
 
