@@ -71,6 +71,8 @@ Sort what you own first, then choose bins, racks, and shelves sized to what actu
 - [Organization: Closet & Home Storage Solutions](https://guides.gableby.com/organization/)
 - [Patio: Outdoor Seating & Décor](https://guides.gableby.com/patio/)
 - [Pet Supplies: Dog & Cat Everyday Essentials](https://guides.gableby.com/pet-supplies/)
+- [Small-Space Living: Furniture, Storage & Layout for Compact Homes](https://guides.gableby.com/small-space-living/)
+- [Home Décor & Styling: Colors, Textiles, Rugs & Layers](https://guides.gableby.com/home-decor-styling/)
 
 - Furniture — https://gableby.com/collections/furniture
 - Bath & bedding — https://gableby.com/collections/bath-bedding
