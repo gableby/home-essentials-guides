@@ -3,6 +3,11 @@ layout: default
 title: "Kitchen & Dining: Cookware, Serveware & Table Essentials"
 description: "A buying checklist for cookware, serving pieces, tableware, and small kitchen essentials that match how the kitchen actually gets used, covering pans, pots, dishes, utensils, and serveware for U.S. homes."
 image: "https://guides.gableby.com/assets/kitchen.jpg"
+category: kitchen
+category_name: Kitchen & Dining
+collection: /collections/kitchen-dining
+collection_name: Kitchen & dining
+tags: [cookware, serveware, tableware, dining]
 ---
 
 # Kitchen & Dining: Cookware, Serveware & Table Essentials
