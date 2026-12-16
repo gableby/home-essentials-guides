@@ -138,16 +138,18 @@
 
     {{ content }}
 
-    {% assign related = site.pages | where: "category", page.category | where_exp: "x", "x.layout != 'category' and x.url != page.url" | sort: "title" | limit: 3 %}
+    {% assign related = site.pages | where: "category", page.category | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
     {% if related.size > 0 %}
     <section class="related">
       <h2>More in {{ page.category_name }}</h2>
       <div class="guide-list">
         {% for r in related %}
+        {% unless r.url == page.url %}
         <div class="guide-row">
           <h3><a href="{{ r.url }}">{{ r.title }}</a></h3>
           <p>{{ r.description }}</p>
         </div>
+        {% endunless %}
         {% endfor %}
       </div>
     </section>
@@ -164,10 +166,12 @@
         </div>
         <div>
           <h3>Explore guides</h3>
-          {% assign guides = site.pages | where_exp: "x", "x.layout != 'category' and x.url != '/'" | sort: "title" %}
+          {% assign guides = site.pages | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
           <ul>
             {% for g in guides %}
+              {% unless g.url == '/' %}
               <li><a href="{{ g.url }}">{{ g.title }}</a></li>
+              {% endunless %}
             {% endfor %}
           </ul>
         </div>
