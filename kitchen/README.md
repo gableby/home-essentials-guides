@@ -51,6 +51,12 @@ Versatile platters, serving bowls, and utensils that work for everyday meals and
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+- [Organization: Closet & Home Storage Solutions](https://guides.gableby.com/organization/)
+
 - Kitchen & dining — https://gableby.com/collections/kitchen-dining
 - Organization — https://gableby.com/collections/organization
 - Patio — https://gableby.com/collections/patio
