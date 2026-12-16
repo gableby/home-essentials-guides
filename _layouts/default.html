@@ -76,9 +76,6 @@
     .foot-grid h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 10px}
     .foot-grid ul{list-style:none;margin:0;padding:0}
     .foot-grid li{margin:6px 0}
-    .guides-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
-    .guides-cols li{margin:0}
-    .guides-head{text-align:center}
     .foot-grid a{color:var(--ink);font-size:.92rem}
     .foot-brand p{font-size:.92rem;color:var(--muted);max-width:320px}
     .foot-legal{border-top:1px solid var(--line);padding:16px 0 24px;font-size:.85rem;color:var(--muted)}
@@ -168,13 +165,12 @@
           <p>Questions: <a href="mailto:support@gableby.com">support@gableby.com</a></p>
         </div>
         <div>
-          <h3 class="guides-head">Explore guides</h3>
-          {% assign guides = site.pages | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
-          <ul class="guides-cols">
-            {% for g in guides %}
-              {% if g.category and g.url != '/' %}
-              <li><a href="{{ g.url }}">{{ g.title }}</a></li>
-              {% endif %}
+          <h3>Explore guides</h3>
+          {% assign foot_cats = "furniture|Furniture,bedding|Bedding,kitchen|Kitchen & Dining,lighting|Lighting,organization|Organization,patio|Patio,pet-supplies|Pet Supplies,home-decor|Home Décor,essentials|New Home Essentials" | split: "," %}
+          <ul>
+            {% for n in foot_cats %}
+              {% assign pair = n | split: "|" %}
+              <li><a href="/categories/{{ pair[0] }}/">{{ pair[1] }}</a></li>
             {% endfor %}
           </ul>
         </div>
