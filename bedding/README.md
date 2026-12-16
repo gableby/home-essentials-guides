@@ -51,6 +51,12 @@ Match the sheet and cover dimensions to the exact mattress size; California king
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+- [Pet Supplies: Dog & Cat Everyday Essentials](https://guides.gableby.com/pet-supplies/)
+
 - Bath & bedding — https://gableby.com/collections/bath-bedding
 - Home décor — https://gableby.com/collections/homedecor
 - Pet supplies — https://gableby.com/collections/pet-supplies
