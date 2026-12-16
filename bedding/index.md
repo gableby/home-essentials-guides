@@ -3,6 +3,11 @@ layout: default
 title: "Bedding: Sets, Layers & Sleep Basics"
 description: "A practical checklist for choosing sheets, blankets, bedding sets, and layers that fit the mattress and the season, covering sheets, comforters, quilts, duvet covers, and pillow basics for U.S. homes."
 image: "https://guides.gableby.com/assets/bedding.jpg"
+category: bedding
+category_name: Bedding
+collection: /collections/bath-bedding
+collection_name: Bath & bedding
+tags: [sheets, duvet, layers, sleep, bedding-sets]
 ---
 
 # Bedding: Sets, Layers & Sleep Basics
