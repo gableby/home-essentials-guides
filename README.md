@@ -62,7 +62,7 @@ Yes. The buying checklists and FAQs are public reference material; browsing them
 Questions: support@gableby.com
 
 ---
-*Last updated: 2026-12-15.*
+*Last updated: 2026-12-16.*
 
 <script type="application/ld+json">
 {
