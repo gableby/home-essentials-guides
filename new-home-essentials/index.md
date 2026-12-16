@@ -3,6 +3,11 @@ layout: default
 title: "New Home Essentials: A Prioritized Room-by-Room Checklist"
 description: "A room-by-room checklist for what to buy first when setting up a new home — seating, bedding, lighting, storage, and pet essentials — ordered by how the space gets used day to day, for U.S. homes."
 image: "https://guides.gableby.com/assets/new-home-essentials.jpg"
+category: essentials
+category_name: New Home Essentials
+collection: /
+collection_name: Gableby store
+tags: [new-home, checklist, apartment, starter-kit]
 ---
 
 # New Home Essentials: A Prioritized Room-by-Room Checklist
