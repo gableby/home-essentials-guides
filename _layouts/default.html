@@ -139,7 +139,7 @@
     {{ content }}
 
     {% assign related = site.pages | where: "category", page.category | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
-    {% if related.size > 0 %}
+    {% if related.size > 0 and page.layout != "category" %}
     <section class="related">
       <h2>More in {{ page.category_name }}</h2>
       <div class="guide-list">
