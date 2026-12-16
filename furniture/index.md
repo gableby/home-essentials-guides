@@ -3,6 +3,11 @@ layout: default
 title: "Furniture: Living Room, Bedroom & Kitchen Pieces"
 description: "A sizing, layout, and selection checklist for everyday furniture that fits the room and the routine, covering sofas, seating, beds, tables, and storage pieces for U.S. homes."
 image: "https://guides.gableby.com/assets/furniture.jpg"
+category: furniture
+category_name: Furniture
+collection: /collections/furniture
+collection_name: Furniture
+tags: [sofas, beds, tables, storage, living-room]
 ---
 
 # Furniture: Living Room, Bedroom & Kitchen Pieces
