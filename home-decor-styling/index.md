@@ -2,6 +2,7 @@
 layout: default
 title: "Home Décor & Styling: Colors, Textiles, Rugs & Layers"
 description: "A framework for putting a room together: balancing color and tone, layering cushions and textiles, choosing rugs and mirrors, and matching light to the mood."
+image: "https://guides.gableby.com/assets/home-decor-styling.jpg"
 ---
 
 # Home Décor & Styling: Colors, Textiles, Rugs & Layers
