@@ -108,10 +108,10 @@ Questions: support@gableby.com
   "itemListElement": [
     {% assign home_docs = site.pages | sort: "title" %}
     {% assign guide_total = 0 %}
-    {% for p in home_docs %}{% if p.layout != 'category' and p.url != '/' %}{% assign guide_total = guide_total | plus: 1 %}{% endif %}{% endfor %}
+    {% for p in home_docs %}{% if p.layout != 'category' and p.url != '/' and p.category %}{% assign guide_total = guide_total | plus: 1 %}{% endif %}{% endfor %}
     {% assign guide_idx = 0 %}
     {% for p in home_docs %}
-      {% if p.layout != 'category' and p.url != '/' %}
+      {% if p.layout != 'category' and p.url != '/' and p.category %}
         {% assign guide_idx = guide_idx | plus: 1 %}
         { "@type": "ListItem", "position": {{ guide_idx }}, "url": "https://guides.gableby.com{{ p.url }}", "name": {{ p.title | jsonify }} }{% if guide_idx < guide_total %},{% endif %}
       {% endif %}
