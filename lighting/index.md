@@ -3,6 +3,11 @@ layout: default
 title: "Lighting: Ambient, Task & Accent Light"
 description: "A checklist for choosing indoor lighting, string lights, ceiling fixtures, and task lamps that match the room's layout and what it's used for, covering ambient, task, and accent light for U.S. homes."
 image: "https://guides.gableby.com/assets/lighting.jpg"
+category: lighting
+category_name: Lighting
+collection: /collections/lighting
+collection_name: Lighting
+tags: [ambient-light, task-light, accent-light, indoor]
 ---
 
 # Lighting: Ambient, Task & Accent Light
