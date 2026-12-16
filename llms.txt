@@ -6,7 +6,7 @@
 - [Gableby main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies; free standard delivery and 30-day free returns across the United States.
 
 ## Open data
-- [Open Data](https://guides.gableby.com/open-data/): Public brand facts, the guide directory map, and machine-readable entries (llms.txt, agents.md, sitemap) for search and AI references.
+- [Open Data](https://guides.gableby.com/open-data/): Public brand facts, catalog structure, and machine-readable entries (llms.txt, agents.md, sitemap) for search and AI references.
 
 ## Categories
 - [Furniture guides](https://guides.gableby.com/categories/furniture/): Sizing, layout, and selection checklists for sofas, beds, tables, and storage pieces that fit the room.
