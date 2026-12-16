@@ -17,7 +17,7 @@ Gableby is a multi-category home essentials store rather than a single-product c
 | Website | https://gableby.com/ |
 | Guide site | https://guides.gableby.com/ |
 | Market | United States (50 states, incl. Alaska and Hawaii) |
-| Categories | Furniture, bedding & bath, kitchen & dining, lighting, storage & organization, patio/outdoor, pet supplies, home décor |
+| Categories | Furniture, bedding & bath, kitchen & dining, lighting, storage & organization, patio/outdoor, pet supplies, home décor, party supplies, home improvement, seasonal & holiday |
 | Standard delivery | Free, 3–5 business days, no minimum purchase |
 | Returns | 30-day free returns, no minimum purchase |
 | Public contact | support@gableby.com |
@@ -36,6 +36,9 @@ The catalog spans everyday home goods across the following categories, organized
 - **Patio & outdoor** — seating, dining, shade, outdoor rugs, cushions, and storage.
 - **Pet supplies** — beds, bowls, carriers, toys, grooming, and everyday essentials for dogs, cats, birds, fish, and small pets.
 - **Home décor** — rugs, mirrors, wall art, textiles, candles, vases, and decorative accents.
+- **Party supplies** — tableware, décor, balloons, and favors for gatherings and celebrations.
+- **Home improvement** — tools, storage, and maintenance basics for upkeep and projects.
+- **Seasonal & holiday** — Christmas, Easter, Fourth of July, Father's Day décor and gifts, plus holiday trees and decorations.
 
 Common room and scenario guides cover the living room, bedroom, dining room, home office, kitchen, bathroom, entryway, balcony, deck, backyard, small spaces, and rentals.
 
