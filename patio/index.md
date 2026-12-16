@@ -3,6 +3,11 @@ layout: default
 title: "Patio: Outdoor Seating & Décor"
 description: "A checklist for choosing outdoor furniture, cushions, rugs, and patio décor that holds up on a deck, balcony, or backyard, covering seating, tables, and outdoor accents for U.S. homes."
 image: "https://guides.gableby.com/assets/patio.jpg"
+category: patio
+category_name: Patio
+collection: /collections/patio
+collection_name: Patio
+tags: [outdoor-seating, deck, balcony, outdoor-decor]
 ---
 
 # Patio: Outdoor Seating & Décor
