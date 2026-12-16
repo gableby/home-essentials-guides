@@ -1,0 +1,15 @@
+title: Gableby Home Essentials Guides
+description: "Category-by-category buying and styling guide library for everyday U.S. homes — furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, maintained by Gableby."
+url: "https://guides.gableby.com"
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+# Keep the repository README for the GitHub repo page; it is not rendered into the site.
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
