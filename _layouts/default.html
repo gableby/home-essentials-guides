@@ -76,6 +76,8 @@
     .foot-grid h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 10px}
     .foot-grid ul{list-style:none;margin:0;padding:0}
     .foot-grid li{margin:6px 0}
+    .guides-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+    .guides-cols li{margin:0}
     .foot-grid a{color:var(--ink);font-size:.92rem}
     .foot-brand p{font-size:.92rem;color:var(--muted);max-width:320px}
     .foot-legal{border-top:1px solid var(--line);padding:16px 0 24px;font-size:.85rem;color:var(--muted)}
@@ -167,7 +169,7 @@
         <div>
           <h3>Explore guides</h3>
           {% assign guides = site.pages | where_exp: "x", "x.layout != 'category'" | sort: "title" %}
-          <ul>
+          <ul class="guides-cols">
             {% for g in guides %}
               {% unless g.url == '/' %}
               <li><a href="{{ g.url }}">{{ g.title }}</a></li>
