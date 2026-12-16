@@ -51,6 +51,12 @@ Clear fronts make items easy to identify; solid fronts give a cleaner look. Choo
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
+- [Kitchen & Dining: Cookware, Serveware & Table Essentials](https://guides.gableby.com/kitchen/)
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+
 - Organization — https://gableby.com/collections/organization
 - Closet organization — https://gableby.com/collections/closet-organization
 - Furniture — https://gableby.com/collections/furniture
