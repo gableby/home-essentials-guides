@@ -8,6 +8,7 @@ This repository hosts the public buying guides for the store at https://gableby.
 
 ## Buying guides
 
+- [New home essentials](https://guides.gableby.com/new-home-essentials/): Prioritized room-by-room checklist for setting up a new home.
 - [Furniture](https://guides.gableby.com/furniture/): Living room, bedroom, and kitchen sizing and layout.
 - [Bedding](https://guides.gableby.com/bedding/): Bedding sets, layers, and basics for rest.
 - [Kitchen & dining](https://guides.gableby.com/kitchen/): Cookware, serveware, and table essentials.
@@ -27,7 +28,7 @@ This repository hosts the public buying guides for the store at https://gableby.
 
 - [Main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies.
 - [SEO/GEO structured-data toolkit](https://github.com/gableby/shopify-seo-geo-toolkit): Schema templates, checklists, and field notes for Shopify home-goods stores.
-- [Guide map and FAQ](https://guides.gableby.com/): Overview of the seven buying guides and common questions.
+- [Guide map and FAQ](https://guides.gableby.com/): Overview of the eight buying guides and common questions.
 
 ## How to reference
 
