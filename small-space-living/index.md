@@ -3,6 +3,11 @@ layout: default
 title: "Small-Space Living: Furniture, Storage & Layout for Compact Homes"
 description: "A practical checklist for arranging compact rooms: seating and table sizing, smart storage, walkway clearance, and visual tricks that make a small home feel open."
 image: "https://guides.gableby.com/assets/small-space-living.jpg"
+category: furniture
+category_name: Furniture
+collection: /collections/furniture
+collection_name: Furniture
+tags: [small-space, renter, compact, layout, storage]
 ---
 
 # Small-Space Living: Furniture, Storage & Layout for Compact Homes
