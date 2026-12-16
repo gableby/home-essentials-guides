@@ -51,6 +51,12 @@ Weather-resistant wicker, metal or resin frames, rust-resistant hardware, and ou
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+- [Lighting: Ambient, Task & Accent Light](https://guides.gableby.com/lighting/)
+
 - Patio — https://gableby.com/collections/patio
 - Furniture — https://gableby.com/collections/furniture
 - Lighting — https://gableby.com/collections/lighting
