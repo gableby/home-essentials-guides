@@ -21,7 +21,7 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
   <div class="cat-card">
     <h3><a href="/categories/{{ c }}/">{{ cat_page.category_name }}</a></h3>
     <p>{{ cat_page.description }}</p>
-    <div class="cat-meta">{{ docs.size }} guide{{ docs.size | pluralize }}</div>
+    <div class="cat-meta">{{ docs.size }} guides</div>
   </div>
   {% endif %}
 {% endfor %}
