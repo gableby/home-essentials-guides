@@ -8,6 +8,7 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 
 | Guide | What it covers | Store collection |
 | --- | --- | --- |
+| [New home essentials](https://guides.gableby.com/new-home-essentials/) | Prioritized room-by-room checklist for setting up a new home | [Gableby store](https://gableby.com/) |
 | [Furniture](https://guides.gableby.com/furniture/) | Living room, bedroom, and kitchen sizing and layout | [Furniture](https://gableby.com/collections/furniture) |
 | [Bedding](https://guides.gableby.com/bedding/) | Bedding sets, layers, and basics for rest | [Bath & bedding](https://gableby.com/collections/bath-bedding) |
 | [Kitchen & dining](https://guides.gableby.com/kitchen/) | Cookware, serveware, and table essentials | [Kitchen & dining](https://gableby.com/collections/kitchen-dining) |
@@ -25,6 +26,7 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
 
 ## How this is organized
 
+- [New home essentials](https://guides.gableby.com/new-home-essentials/) — prioritized room-by-room checklist
 - [Furniture](https://guides.gableby.com/furniture/) — seating, tables, and storage pieces
 - [Bedding](https://guides.gableby.com/bedding/) — bedding sets and sleep basics
 - [Kitchen & dining](https://guides.gableby.com/kitchen/) — cookware and dining essentials
