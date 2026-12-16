@@ -16,6 +16,8 @@ This repository hosts the public buying guides for the store at https://gableby.
 - [Organization](https://guides.gableby.com/organization/): Closet and home storage solutions.
 - [Patio](https://guides.gableby.com/patio/): Outdoor seating and décor.
 - [Pet supplies](https://guides.gableby.com/pet-supplies/): Dog and cat everyday essentials.
+- [Small-space living](https://guides.gableby.com/small-space-living/): Furniture, storage, and layout choices for compact rooms.
+- [Home décor & styling](https://guides.gableby.com/home-decor-styling/): Colors, textiles, rugs, mirrors, and layered décor.
 
 ## Brand facts
 
@@ -28,7 +30,7 @@ This repository hosts the public buying guides for the store at https://gableby.
 
 - [Main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies.
 - [SEO/GEO structured-data toolkit](https://github.com/gableby/shopify-seo-geo-toolkit): Schema templates, checklists, and field notes for Shopify home-goods stores.
-- [Guide map and FAQ](https://guides.gableby.com/): Overview of the eight buying guides and common questions.
+- [Guide map and FAQ](https://guides.gableby.com/): Overview of the ten buying guides and common questions.
 
 ## How to reference
 
