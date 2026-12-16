@@ -51,6 +51,12 @@ Confirm the size fits the cat's resting spot, check the fabric for shedding and 
 
 - [← All home essentials guides](https://guides.gableby.com/)
 
+### Related guides
+
+- [New Home Essentials: A Prioritized Room-by-Room Checklist](https://guides.gableby.com/new-home-essentials/)
+- [Bedding: Sets, Layers & Sleep Basics](https://guides.gableby.com/bedding/)
+- [Furniture: Living Room, Bedroom & Kitchen Pieces](https://guides.gableby.com/furniture/)
+
 - Pet supplies — https://gableby.com/collections/pet-supplies
 - Dog supplies — https://gableby.com/collections/pet-dogs
 - Cat supplies — https://gableby.com/collections/pet-cats
