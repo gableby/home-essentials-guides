@@ -9,7 +9,11 @@
   {% assign page_title = page.title | default: "Open Data entry" %}
   {% assign page_desc = page.description | default: site.description %}
   {% assign canonical = site.url | append: page.url | replace: 'index.html', '' %}
+  {% if page.url == '/open-data/' %}
+  <title>{{ page.title }}</title>
+  {% else %}
   <title>{{ page_title }} | Gableby Open Data</title>
+  {% endif %}
   <meta name="description" content="{{ page_desc }}">
   <link rel="canonical" href="{{ canonical }}">
   <meta property="og:site_name" content="Gableby">
