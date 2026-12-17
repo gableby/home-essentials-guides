@@ -339,6 +339,41 @@ This repository hosts the public buying guides for the store at https://gableby.
 
 - [Main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies.
 - [Open Data](https://guides.gableby.com/open-data/): Public brand facts, catalog structure, and machine-readable entries for search and AI references.
+<!-- od-entries -->
+  **Category facts**
+  - [Bedding & Bath Category Facts](https://guides.gableby.com/open-data/category-bedding-bath/)
+  - [Furniture Category Facts](https://guides.gableby.com/open-data/category-furniture/)
+  - [Home Décor Category Facts](https://guides.gableby.com/open-data/category-home-decor/)
+  - [Home Improvement Category Facts](https://guides.gableby.com/open-data/category-home-improvement/)
+  - [Kitchen & Dining Category Facts](https://guides.gableby.com/open-data/category-kitchen-dining/)
+  - [Lighting Category Facts](https://guides.gableby.com/open-data/category-lighting/)
+  - [Organization Category Facts](https://guides.gableby.com/open-data/category-organization/)
+  - [Party Supplies Category Facts](https://guides.gableby.com/open-data/category-party-supplies/)
+  - [Patio & Outdoor Category Facts](https://guides.gableby.com/open-data/category-patio-outdoor/)
+  - [Pet Supplies Category Facts](https://guides.gableby.com/open-data/category-pet-supplies/)
+  - [Seasonal & Holiday Category Facts](https://guides.gableby.com/open-data/category-seasonal-holiday/)
+  **Room coverage**
+  - [Backyard, Deck & Balcony Coverage](https://guides.gableby.com/open-data/outdoor-backyard-balcony/)
+  - [Bathroom Coverage](https://guides.gableby.com/open-data/room-bathroom/)
+  - [Bedroom Coverage](https://guides.gableby.com/open-data/room-bedroom/)
+  - [Dining Room Coverage](https://guides.gableby.com/open-data/room-dining-room/)
+  - [Hallway & Mudroom Coverage](https://guides.gableby.com/open-data/room-hallway-mudroom/)
+  - [Home Office Coverage](https://guides.gableby.com/open-data/room-home-office/)
+  - [Kitchen Coverage](https://guides.gableby.com/open-data/room-kitchen/)
+  - [Laundry & Utility Room Coverage](https://guides.gableby.com/open-data/room-laundry-utility/)
+  - [Living Room Coverage](https://guides.gableby.com/open-data/room-living-room/)
+  - [Small-Space & Rental Coverage](https://guides.gableby.com/open-data/small-space-rental/)
+  **Reference standards**
+  - [Bed Frame and Mattress Size Pairing (Reference)](https://guides.gableby.com/open-data/ref-bed-mattress-sizes/)
+  - [Bedding & Pillow Sizing (Reference)](https://guides.gableby.com/open-data/ref-bedding-pillow-sizing/)
+  - [Dining Table Seats & Room Fit (Reference)](https://guides.gableby.com/open-data/ref-dining-table-seats/)
+  - [Gathering Tableware & Seating (Reference)](https://guides.gableby.com/open-data/ref-gathering-tableware/)
+  - [Pet Bed Sizing by Pet Size (Reference)](https://guides.gableby.com/open-data/ref-pet-bed-size/)
+  - [Room Lighting Zones (Reference)](https://guides.gableby.com/open-data/ref-room-lighting-zones/)
+  - [Rug Sizes by Furniture Layout (Reference)](https://guides.gableby.com/open-data/ref-rug-layout-sizes/)
+  - [Sofa Seat Count & Room Fit (Reference)](https://guides.gableby.com/open-data/ref-sofa-seat-count/)
+  - [Storage by Room (Reference)](https://guides.gableby.com/open-data/ref-storage-by-room/)
+  <!-- /od-entries -->
 - [SEO/GEO structured-data toolkit](https://github.com/gableby/shopify-seo-geo-toolkit): Schema templates, checklists, and field notes for Shopify home-goods stores.
 - [Guide map and FAQ](https://guides.gableby.com/): Overview of the buying guides and common questions.
 
