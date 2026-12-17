@@ -30,7 +30,7 @@ A size-name reference for matching a mattress to a bed frame and planning bedroo
   </table>
 </div>
 
-<p class="od-note">General reference only. Bed frame and headboard dimensions vary by product; always confirm the listing's measurements, mattress depth, and any clearance before ordering. This entry does not list material, comfort rating, weight capacity, or product-specific stock.</p>
+<p class="od-note">General reference only. Bed frame and headboard dimensions vary by product; always confirm the listing's measurements, mattress depth, and any clearance before ordering. This entry does not list product-specific specs, comfort ratings, or stock.</p>
 
 <div class="od-related">
   <h2>Related Open Data entries</h2>
