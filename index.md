@@ -25,11 +25,6 @@ Each guide keeps short, decision-oriented checklists, comparison dimensions, com
   </div>
   {% endif %}
 {% endfor %}
-  <div class="cat-card cat-card--opendata">
-    <h3><a href="/open-data/">Open Data</a></h3>
-    <p>Public brand facts, category and room coverage, and machine-readable entries such as llms.txt, agents.md, and the sitemap for the Gableby catalog.</p>
-    <div class="cat-meta">Directory &amp; facts</div>
-  </div>
 </div>
 
 ## What's inside each guide
