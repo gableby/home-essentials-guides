@@ -8,7 +8,7 @@ collection: /collections/furniture
 audience: "Anyone mapping furniture types to the catalog."
 ---
 
-# Furniture category facts
+# Furniture Category Facts
 
 The furniture category covers the seating, beds, tables, and storage pieces that anchor a U.S. home's main rooms.
 
