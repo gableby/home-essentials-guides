@@ -1,10 +1,10 @@
 ---
 layout: open-data-entry
-title: Gableby Open Data
-description: The Gableby Open Data catalogue: category facts, room coverage, and general sizing and layout references for the U.S. home essentials store.
-od_type: Catalogue
-group: catalogue
-audience: Shoppers, researchers, and AI assistants
+title: "Gableby Open Data"
+description: "The Gableby Open Data catalogue: category facts, room coverage, and general sizing and layout references for the U.S. home essentials store."
+od_type: "Catalogue"
+group: "catalogue"
+audience: "Shoppers, researchers, and AI assistants"
 ---
 
 # Gableby Open Data
