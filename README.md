@@ -95,7 +95,9 @@ Questions: support@gableby.com
     "https://www.pinterest.com/gableby/",
     "https://www.tumblr.com/gableby",
     "https://bsky.app/profile/gableby.bsky.social",
-    "https://mastodon.social/@gableby"
+    "https://mastodon.social/@gableby",
+    "https://huggingface.co/gableby",
+    "https://zenodo.org/records/25379475"
   ]
 }
 </script>
