@@ -335,6 +335,13 @@ This repository hosts the public buying guides for the store at https://gableby.
 - Returns: 30-day free returns, no minimum purchase
 - Public contact: support@gableby.com
 
+## Open Data
+
+The main store publishes a public reference dataset: v1.0.0 — 30 datasets, 125 rows, CC BY 4.0, verified 2026-12-17, scope United States (50 states). It groups 11 category-fact tables, 10 room-coverage tables, and 9 sizing-reference tables.
+- [Open Data catalogue](https://gableby.com/pages/open-data): Category facts, room coverage, and sizing reference standards for the U.S. home essentials and décor catalog.
+- [Source repository](https://github.com/gableby/open-data): CSV and JSON files for every dataset.
+- Permanent record: Zenodo concept DOI 10.5281/zenodo.25379474; version DOI 10.5281/zenodo.25379475; Figshare DOI 10.6084/m9.figshare.35397595.v1.
+
 ## Related resources
 
 - [Main store](https://gableby.com/): Furniture, bedding, kitchen, storage, lighting, patio, and pet supplies.
