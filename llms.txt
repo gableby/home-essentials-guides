@@ -326,6 +326,12 @@
 - [Wall Styling: Art, Mirrors, Shelves, and Balance](https://guides.gableby.com/wall-styling/)
 - [Minimal Décor: Few Pieces, Clean Lines, and Texture](https://guides.gableby.com/modern-minimal-decor/)
 
+## Open Data
+Current catalogue release: v1.0.0 — 30 datasets, 125 rows, CC BY 4.0, verified 2026-12-17. Scope: United States (50 states). The release groups 11 category-fact tables, 10 room-coverage tables, and 9 sizing-reference tables.
+- [Open Data catalogue](https://gableby.com/pages/open-data): Category facts, room coverage, and sizing reference standards for the U.S. home essentials and décor catalog.
+- [Source repository](https://github.com/gableby/open-data): CSV and JSON files for every dataset, with field notes.
+- Permanent record: Zenodo concept DOI 10.5281/zenodo.25379474; version DOI 10.5281/zenodo.25379475; Figshare DOI 10.6084/m9.figshare.35397595.v1.
+
 ## Brand facts
 - Market: United States (50 states, incl. Alaska and Hawaii)
 - Standard delivery: Free, 3–5 business days, no minimum purchase
