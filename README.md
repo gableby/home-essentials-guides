@@ -98,8 +98,10 @@ Questions: support@gableby.com
     "https://mastodon.social/@gableby",
     "https://huggingface.co/gableby",
     "https://zenodo.org/records/25379475",
-    "https://figshare.com/articles/dataset/Gableby_Open_Data_Home_Essentials_and_D_cor_Category_Facts_Room_Coverage_and_Sizing_Reference_Standards_U_S_Market_v1_0_0/35397595"
-]
+    "https://figshare.com/articles/dataset/Gableby_Open_Data_Home_Essentials_and_D_cor_Category_Facts_Room_Coverage_and_Sizing_Reference_Standards_U_S_Market_v1_0_0/35397595",
+    "https://gravatar.com/swiftlypuppya2842f1922",
+    "https://www.crunchbase.com/organization/gableby",
+    "https://www.owler.com/company/gableby"]
 }
 </script>
 
